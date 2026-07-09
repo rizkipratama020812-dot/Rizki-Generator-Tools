@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rizki-Generator Tools</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts untuk tampilan modern -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Creative Studio</h1>
+            <p>BY RIZKI</p>
+        </header>
+
+        <!-- Navigasi Menu / Fitur -->
+        <nav class="tools-nav">
+            <button class="nav-btn active" data-target="naruto">Naruto</button>
+            <button class="nav-btn" data-target="brat">Brat</button>
+            <button class="nav-btn" data-target="bratvid">Bratvid</button>
+            <button class="nav-btn" data-target="removebg">Hapus BG</button>
+            <button class="nav-btn" data-target="ml">Lobi ML</button>
+            <button class="nav-btn" data-target="ff">Lobi FF</button>
+            <button class="nav-btn" data-target="ktp">Buat KTP</button>
+        </nav>
+
+        <main class="main-content">
+            <!-- Dynamic Form Section -->
+            <div class="form-container">
+                <h2 id="tool-title">Teks Naruto</h2>
+                <form id="generator-form">
+                    <div id="dynamic-inputs">
+                        <!-- Input akan di-render otomatis oleh JavaScript -->
+                    </div>
+                    <button type="submit" id="btn-generate">Generate Gambar</button>
+                </form>
+            </div>
+
+            <!-- Preview & Download Section -->
+            <div class="preview-container">
+                <div class="preview-box">
+                    <div id="loading" class="spinner hidden"></div>
+                    <img id="result-image" src="" alt="Preview Hasil" class="hidden">
+                    <div id="placeholder-text">Hasil generator akan muncul di sini</div>
+                </div>
+                <button id="btn-download" class="hidden">Download Gambar</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
