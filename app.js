@@ -3,22 +3,22 @@ const schemaTools = {
     naruto: {
         title: "Teks Naruto",
         inputs: [{ id: "text", label: "Masukkan Teks", type: "text", placeholder: "Contoh: Uzumaki" }],
-        buildUrl: (vals) => `https://api.cmnty.web.id/maker/naruto?text=${encodeURIComponent(vals.text)}`
+        buildUrl: (vals) => `https://api.cmnty.biz.id/maker/naruto?text=${encodeURIComponent(vals.text)}`
     },
     brat: {
         title: "Teks Brat",
         inputs: [{ id: "text", label: "Masukkan Teks", type: "text", placeholder: "Contoh: Simpel" }],
-        buildUrl: (vals) => `https://api.cmnty.web.id/maker/brat?text=${encodeURIComponent(vals.text)}`
+        buildUrl: (vals) => `https://api.cmnty.biz.id/maker/brat?text=${encodeURIComponent(vals.text)}`
     },
     bratvid: {
         title: "Teks Bratvid",
         inputs: [{ id: "text", label: "Masukkan Teks", type: "text", placeholder: "Contoh: Bergerak" }],
-        buildUrl: (vals) => `https://api.cmnty.web.id/maker/bratvid?text=${encodeURIComponent(vals.text)}`
+        buildUrl: (vals) => `https://api.cmnty.biz.id/maker/bratvid?text=${encodeURIComponent(vals.text)}`
     },
     removebg: {
         title: "Hapus Background",
         inputs: [{ id: "url", label: "Upload URL Gambar", type: "url", placeholder: "https://example.com/gambar.jpg" }],
-        buildUrl: (vals) => `https://api.cmnty.web.id/tools/removebg?url=${encodeURIComponent(vals.url)}`
+        buildUrl: (vals) => `https://api.cmnty.biz.id/tools/removebg?url=${encodeURIComponent(vals.url)}`
     },
     ml: {
         title: "Lobi Mobile Legends",
@@ -27,12 +27,12 @@ const schemaTools = {
             { id: "rank", label: "Rank", type: "text", placeholder: "Contoh: imo" },
             { id: "avatar", label: "URL Avatar/Foto", type: "url", placeholder: "https://example.com/avatar.jpg" }
         ],
-        buildUrl: (vals) => `https://api.cmnty.web.id/maker/fake-ml?usr=${encodeURIComponent(vals.usr)}&rank=${encodeURIComponent(vals.rank)}&border=random&lobby_type=indo&avatar=${encodeURIComponent(vals.avatar)}`
+        buildUrl: (vals) => `https://api.cmnty.biz.id/maker/fake-ml?usr=${encodeURIComponent(vals.usr)}&rank=${encodeURIComponent(vals.rank)}&border=random&lobby_type=indo&avatar=${encodeURIComponent(vals.avatar)}`
     },
     ff: {
         title: "Lobi Free Fire",
         inputs: [{ id: "usr", label: "Nama Player", type: "text", placeholder: "Contoh: BooyahKing" }],
-        buildUrl: (vals) => `https://api.cmnty.web.id/maker/fake-ff?usr=${encodeURIComponent(vals.usr)}`
+        buildUrl: (vals) => `https://api.cmnty.biz.id/maker/fake-ff?usr=${encodeURIComponent(vals.usr)}`
     },
     ktp: {
         title: "Buat E-KTP",
@@ -55,7 +55,7 @@ const schemaTools = {
             { id: "pas_photo", label: "URL Pas Foto", type: "url", placeholder: "https://example.com/foto.jpg" }
         ],
         buildUrl: (vals) => {
-            return `https://api.cmnty.web.id/canvas/ektp?provinsi=${encodeURIComponent(vals.provinsi)}&kota=${encodeURIComponent(vals.kota)}&nik=${encodeURIComponent(vals.nik)}&nama=${encodeURIComponent(vals.nama)}&ttl=${encodeURIComponent(vals.ttl)}&jenis_kelamin=${encodeURIComponent(vals.jenis_kelamin)}&golongan_darah=${encodeURIComponent(vals.golongan_darah)}&alamat=${encodeURIComponent(vals.alamat)}&rt%2Frw=${encodeURIComponent(vals.rt_rw)}&kel%2Fdesa=${encodeURIComponent(vals.kel_desa)}&kecamatan=${encodeURIComponent(vals.kecamatan)}&agama=${encodeURIComponent(vals.agama)}&status=${encodeURIComponent(vals.status)}&pekerjaan=${encodeURIComponent(vals.pekerjaan)}&kewarganegaraan=WNI&masa_berlaku=Seumur+Hidup&terbuat=${encodeURIComponent(vals.terbuat)}&pas_photo=${encodeURIComponent(vals.pas_photo)}`;
+            return `https://api.cmnty.biz.id/canvas/ektp?provinsi=${encodeURIComponent(vals.provinsi)}&kota=${encodeURIComponent(vals.kota)}&nik=${encodeURIComponent(vals.nik)}&nama=${encodeURIComponent(vals.nama)}&ttl=${encodeURIComponent(vals.ttl)}&jenis_kelamin=${encodeURIComponent(vals.jenis_kelamin)}&golongan_darah=${encodeURIComponent(vals.golongan_darah)}&alamat=${encodeURIComponent(vals.alamat)}&rt%2Frw=${encodeURIComponent(vals.rt_rw)}&kel%2Fdesa=${encodeURIComponent(vals.kel_desa)}&kecamatan=${encodeURIComponent(vals.kecamatan)}&agama=${encodeURIComponent(vals.agama)}&status=${encodeURIComponent(vals.status)}&pekerjaan=${encodeURIComponent(vals.pekerjaan)}&kewarganegaraan=WNI&masa_berlaku=Seumur+Hidup&terbuat=${encodeURIComponent(vals.terbuat)}&pas_photo=${encodeURIComponent(vals.pas_photo)}`;
         }
     }
 };
